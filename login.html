@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="hy">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<meta name="robots" content="noindex" />
+<title>Մուտք · Նոր սովորողի ուղեցույց</title>
+<link rel="icon" type="image/png" href="assets/favicon.png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Armenian:wght@400;600;700;800&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="index.html">
+    <img class="logo" src="assets/mskh-logo.png" alt="MSKH" width="44" height="44" />
+    <span class="name">Մխիթար Սեբաստացի Կրթահամալիր</span>
+  </a>
+  
+</div></header>
+
+<main class="wrap narrow">
+  <section class="auth">
+    <h1>Բարի գալուստ</h1>
+    <p class="muted">Մուտքագրիր քեզ տրված կոդը։ Եթե կոդ չունես, դիմիր դպրոցին։</p>
+    <form id="f" autocomplete="off">
+      <label for="code">Քո կոդը</label>
+      <input id="code" name="code" inputmode="text" autocapitalize="characters" spellcheck="false" placeholder="XXXX-XXXX" maxlength="12" required />
+      <button class="btn" type="submit">Մուտք →</button>
+      <p class="err" id="err" role="alert"></p>
+    </form>
+  </section>
+</main>
+<script src="js/page-login.js"></script>
+</body>
+</html>

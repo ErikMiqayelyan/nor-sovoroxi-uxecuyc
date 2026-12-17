@@ -1,0 +1,16 @@
+# Render.com Blueprint — կապվում է GitHub-ի ռեպոյին, թարմացվում է ամեն push-ից հետո
+services:
+  - type: web
+    name: mskh-new-student-guide
+    runtime: docker
+    plan: starter            # մշտական սկավառակի համար պետք է վճարովի պլան
+    healthCheckPath: /healthz
+    disk:
+      name: data
+      mountPath: /data       # այստեղ պահվում են սովորողների տվյալները
+      sizeGB: 1
+    envVars:
+      - key: ADMIN_PASSWORD
+        sync: false          # արժեքը մուտքագրում ես Render-ի վահանակում, ոչ թե ֆայլում
+      - key: SESSION_SECRET
+        generateValue: true  # Render-ը ինքն է ստեղծում պատահական գաղտնի բանալի

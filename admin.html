@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="hy">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<meta name="robots" content="noindex" />
+<title>Ադմին · Նոր սովորողի ուղեցույց</title>
+<link rel="icon" type="image/png" href="assets/favicon.png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Armenian:wght@400;600;700;800&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="index.html">
+    <img class="logo" src="assets/mskh-logo.png" alt="MSKH" width="44" height="44" />
+    <span class="name">Մխիթար Սեբաստացի Կրթահամալիր</span>
+  </a>
+  <button class="who" id="out" type="button" hidden>Ելք</button>
+</div></header>
+
+<main class="wrap">
+  <section class="auth" id="loginBox" hidden>
+    <h1>Ադմինի վահանակ</h1>
+    <form id="lf" autocomplete="off">
+      <label for="pw">Գաղտնաբառ</label>
+      <input id="pw" type="password" autocomplete="current-password" required />
+      <button class="btn" type="submit">Մուտք →</button>
+      <p class="err" id="lerr" role="alert"></p>
+    </form>
+  </section>
+
+  <section id="panel" hidden>
+    <h1 class="adm-title">Սովորողներ</h1>
+    <div class="stats" id="stats"></div>
+
+    <form id="nf" class="newrow" autocomplete="off">
+      <input id="nm" placeholder="Սովորողի անունը և ազգանունը" maxlength="80" required aria-label="Անուն" />
+      <button class="btn" type="submit">+ Տալ հասանելիություն</button>
+    </form>
+
+    <div class="codebox" id="codebox" hidden>
+      <div><small id="codefor"></small><strong id="codeval"></strong></div>
+      <button class="btn ghost" type="button" id="copy">Պատճենել</button>
+      <p class="note">Կոդը ցուցադրվում է միայն մեկ անգամ։ Փոխանցիր սովորողին։ Եթե կորցնի, սեղմիր «Նոր կոդ»։</p>
+    </div>
+
+    <div class="tablewrap">
+      <table id="tbl">
+        <thead><tr><th>Անուն</th><th>Ընթացք (6 կայան)</th><th>Հարմարվելը</th><th>Վերջին այց</th><th></th></tr></thead>
+        <tbody></tbody>
+      </table>
+    </div>
+    <p class="muted" id="empty" hidden>Դեռ սովորող չկա։ Ավելացրու առաջինը վերևում։</p>
+  </section>
+</main>
+<script src="js/admin.js"></script>
+</body>
+</html>
